@@ -4,8 +4,6 @@
 >
 > Three panes — file tree, Monaco editor, streaming chat — wired to a FastAPI agent loop that lets MiMo read, write, search, and execute code in a sandboxed workspace via real OpenAI-style **function calling**.
 
-![architecture](docs/architecture.svg)
-
 ---
 
 ## Why MimoCoder
@@ -44,7 +42,7 @@ The full schema lives in [`backend/app/agent.py`](backend/app/agent.py).
 ### 1. Clone
 
 ```bash
-git clone https://github.com/comlat12/mimocoder.git
+git clone https://github.com/Dimas22u/mimocoder.git
 cd mimocoder
 ```
 
